@@ -1,0 +1,15 @@
+AULA 4 
+.quadrado { //componentes filhos
+    width: 200px; /Largura
+    height: 200px; / Altura
+    background: gray;/ fundo
+    margin: 5px; / espaçamento entre os quadrados
+}
+
+.flex { //componente pai, display flex deve ser no componente pai
+    display: flex; //permite a mudança da ordem dos itens. 
+    Muda o eixo principal, tranforma a ordem de vertical para horizontal,
+    transformando a horizontal em eixo principal
+    justify-content: (tipo de alinhamento); //maneira que os itens serão alinhadas
+    flex-direction: (direção que eu desejo mudar); // muda o eixo principal
+}

@@ -1,0 +1,13 @@
+.quadrado {
+    width: 200px; 
+    height: 200px;
+    background: gray;
+    margin: 5px;
+}
+
+.flex {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
