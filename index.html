@@ -6,11 +6,26 @@
     <link rel="stylesheet" href="style.css">
     <title>Aulas-Intermediaria</title>
 </head>
-<body>
-    <div class="flex">
-        <div class="quadrado amarelo"></div>
-        <div class="quadrado verde"></div>
-        <div class="quadrado azul"></div>
-    </div>
+<body> 
+    <header class="cabeçalho">
+        <h1 class="Titulo">Cachorros e Gatos</h1>
+    </header>  
+    
+    <label for="altura">Altura</label>
+    <input type="number" name="altura" id="altura">
+    
+    <br>
+
+    <label for="peso">Peso</label>
+    <input type="number" name="peso" id="peso">
+
+    <br>
+
+    <p id="resultado-imc">O seu IMC é:</p>
+    <p id="Classificação-imc">Classificado como:</p>
+
+    <button onclick="calcularIMC()">Calcular</button>
+    
+    <script src="script.js"></script>
 </body>
 </html>

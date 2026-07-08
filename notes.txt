@@ -13,3 +13,22 @@ AULA 4
     justify-content: (tipo de alinhamento); //maneira que os itens serão alinhadas
     flex-direction: (direção que eu desejo mudar); // muda o eixo principal
 }
+AULA 5
+        Nivelamento - Java Script
+    -Java Script originalmente foi criado nos navegador. É uma linguagem orientada a objetos para paginas web
+    -<Script> para linkar o Java Script
+    -<console.log> para imprimir uma mensagem
+    -<=> atribui/recebe, quando apenas um sinal de igualdade é um sinal de atribuição
+    -<let> uma forma de declarar uma variável em js 
+    -<prompt> um comando para fazer uma pergunta
+    -<Number, String, Boolean> o tipo da variável. numero, texto ou verdadeiro e falso
+    -<Boolean, 0 e 1> 0 e 1 podem tanto ser numeros quanto ser falso e verdadeiro respectivamente (eu acho)
+    -<if, else, else if> formas de condição if é o se, else é o senão, if else seria "se senão" outra condição sem ser if
+    -<&&> seria o 'E' em uma condição. feita pra juntar duas condições
+    -<input> Cria um quadrado branco que é preenchivel
+    -<label> nomeia o input 
+    -<br> para organizar no html mas não tanto necessário
+    -<function> declara uma função
+    -<document> È do js, é para pegar o html inteiro
+    -<getElementById> é para pegar algum elemento pelo seu id
+    -<value> é para pegar o valor de algum lugar do documento
