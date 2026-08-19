@@ -50,3 +50,6 @@ AULA 6
     -<``(crase)> possibilita colocar uma variavel dentro de um texto. ex: console.log(`Nome : $(pessoa.nome) $(pessoa.idade)`)
     -<alert> faz um alerta na página
     -<confirm> faz uma pergunta que mostra a opção "ok(true)" ou "cancelar(false)"
+
+AULA 7
+    KAHOOT - professor substituto
